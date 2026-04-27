@@ -12,7 +12,8 @@ namespace ProophTest\EventStore\Mock;
 
 use Prooph\Common\Messaging\DomainEvent;
 use Prooph\Common\Messaging\Message;
-use Rhumsaa\Uuid\Uuid;
+use Ramsey\Uuid\Uuid;
+use Ramsey\Uuid\UuidInterface;
 
 /**
  * Class User
@@ -23,7 +24,7 @@ use Rhumsaa\Uuid\Uuid;
 class User
 {
     /**
-     * @var Uuid
+     * @var UuidInterface
      */
     private $userId;
 
@@ -94,7 +95,7 @@ class User
     }
 
     /**
-     * @return Uuid
+     * @return UuidInterface
      */
     public function getId()
     {
