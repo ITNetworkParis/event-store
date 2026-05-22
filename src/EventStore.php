@@ -256,7 +256,7 @@ class EventStore
      * @return CompositeIterator
      * @throws Exception\InvalidArgumentException
      */
-    public function replay(array $streamNames, DateTimeInterface $since = null, array $metadatas = null)
+    public function replay(array $streamNames, ?DateTimeInterface $since = null, ?array $metadatas = null)
     {
         if (empty($streamNames)) {
             throw new Exception\InvalidArgumentException('No stream names given');
@@ -279,7 +279,7 @@ class EventStore
             $iterators[] = $this->adapter->replay($streamName, $since, $metadatas[$key]);
         }
 
-        return new CompositeIterator($iterators, function (Message $message1 = null, Message $message2) {
+        return new CompositeIterator($iterators, function (?Message $message1, Message $message2) {
             if (null === $message1) {
                 return true;
             }

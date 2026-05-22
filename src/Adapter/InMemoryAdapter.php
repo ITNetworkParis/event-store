@@ -130,7 +130,7 @@ class InMemoryAdapter implements Adapter
      * @param array $metadata
      * @return ArrayIterator
      */
-    public function replay(StreamName $streamName, DateTimeInterface $since = null, array $metadata = [])
+    public function replay(StreamName $streamName, ?DateTimeInterface $since = null, array $metadata = [])
     {
         if (! isset($this->streams[$streamName->toString()])) {
             return new ArrayIterator();

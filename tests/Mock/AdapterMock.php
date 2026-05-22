@@ -96,7 +96,7 @@ final class AdapterMock implements Adapter
      * @param array $metadata
      * @return Iterator
      */
-    public function replay(StreamName $streamName, DateTimeInterface $since = null, array $metadata = [])
+    public function replay(StreamName $streamName, ?DateTimeInterface $since = null, array $metadata = [])
     {
         throw new \BadMethodCallException(__CLASS__ . '::' . __METHOD__);
     }

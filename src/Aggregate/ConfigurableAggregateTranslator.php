@@ -119,7 +119,7 @@ class ConfigurableAggregateTranslator implements AggregateTranslator
      * @param null|AggregateTranslatorConfiguration $configuration
      * @return ConfigurableAggregateTranslator
      */
-    public static function fromConfiguration(AggregateTranslatorConfiguration $configuration = null)
+    public static function fromConfiguration(?AggregateTranslatorConfiguration $configuration = null)
     {
         $config = $configuration ?: AggregateTranslatorConfiguration::createWithDefaults();
 

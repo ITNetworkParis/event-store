@@ -73,8 +73,8 @@ class AggregateRepository
         EventStore $eventStore,
         AggregateType $aggregateType,
         AggregateTranslator $aggregateTranslator,
-        SnapshotStore $snapshotStore = null,
-        StreamName $streamName = null,
+        ?SnapshotStore $snapshotStore = null,
+        ?StreamName $streamName = null,
         $oneStreamPerAggregate = false
     ) {
         $this->eventStore = $eventStore;

@@ -61,5 +61,5 @@ interface Adapter
      * @param array $metadata
      * @return Iterator
      */
-    public function replay(StreamName $streamName, DateTimeInterface $since = null, array $metadata = []);
+    public function replay(StreamName $streamName, ?DateTimeInterface $since = null, array $metadata = []);
 }
